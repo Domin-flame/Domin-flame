@@ -8,8 +8,8 @@ I'm an aspiring software developer who enjoys learning by building. I'm interest
 - 🧩 I enjoy exploring clean architecture and applying principles like SOLID in real projects.
 - 🛠️ I work with PHP, Python, JavaScript, and C++, and I'm growing my experience with web technologies.
 - ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-- ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+  ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 ## Featured projects
 
