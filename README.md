@@ -1,14 +1,21 @@
-## Hi there 👋 I'm Dominic 
+# Hey, I'm Dominic 👋
 
-- 🔭 I’m currently working on some cool stuff
-- 🌱 I’m currently learning : 
-  software engineering 
-  object-oriented analysis and design
-  database (SQL, PostgreSQL)
-  Network security
- 
-- 📫 How to reach me: 
-  email: dominicbediguile@gmail.com
-  X: @DBediguile
-- ⚡ Fun fact: 1 million seconds is equivalent to 11 days, 1 billion seconds is equivalent of 30 years
+I'm an aspiring software developer who enjoys learning by building. I'm interested in software architecture, backend development, and creating practical applications that solve real problems.
 
+## About me
+
+- 🌱 Currently learning software engineering, object-oriented analysis and design, SQL/PostgreSQL, and computer networking.
+- 🧩 I enjoy exploring clean architecture and applying principles like SOLID in real projects.
+- 🛠️ I work with PHP, Python, JavaScript, and C++, and I'm growing my experience with web technologies.
+
+## Featured projects
+
+- [**DirHexa**](https://github.com/Domin-flame/DirHexa) — An employee directory built around hexagonal architecture, with a PHP backend and React interface.
+- [**SOLIDPhp**](https://github.com/Domin-flame/SOLIDPhp) — A PHP order-management demo that applies the SOLID principles.
+- [**AIMirage**](https://github.com/Domin-flame/AIMirage) — A lightweight text-to-image app with a FastAPI backend and browser-based interface.
+- [**My portfolio**](https://github.com/Domin-flame/My-portfolio) — A personal portfolio built with HTML, CSS, and JavaScript.
+
+## Get in touch
+
+- 📧 [Email me](mailto:dominicbediguile@gmail.com)
+- 𝕏 [@DBediguile](https://x.com/DBediguile)
